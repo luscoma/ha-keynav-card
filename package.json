@@ -1,0 +1,29 @@
+{
+  "name": "ha-keynav-card",
+  "version": "1.0.0",
+  "description": "Home Assistant Lovelace plugin for keyboard navigation, shortcut keys, and idle auto-actions.",
+  "main": "ha-keynav-card.js",
+  "files": [
+    "ha-keynav-card.js",
+    "hacs.json",
+    "README.md"
+  ],
+  "keywords": [
+    "home-assistant",
+    "homeassistant",
+    "lovelace",
+    "hacs",
+    "custom-card",
+    "keyboard-navigation"
+  ],
+  "author": "luscoma",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/luscoma/ha-keynav-card.git"
+  },
+  "bugs": {
+    "url": "https://github.com/luscoma/ha-keynav-card/issues"
+  },
+  "homepage": "https://github.com/luscoma/ha-keynav-card#readme"
+}
